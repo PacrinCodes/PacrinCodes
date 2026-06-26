@@ -6,7 +6,7 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pacrincodes" alt="pacrincodes" /></a> </p>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
+<img aliign='"right" alt="coding" with="400" src="https://media.tenor.com/GfSX-u7VGM4AAAAM/coding.gif"
 - 👨‍💻 All of my projects are available at [https://pacrincodes.github.io/](https://pacrincodes.github.io/)
 
 - 📫 How to reach me **pacrincode@gmail.com**
